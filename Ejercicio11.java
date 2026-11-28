@@ -1,3 +1,6 @@
+/**
+ * @author Jandry Alejandro Villano Sinchire
+ */
 import java.util.Scanner;
 
 public class Ejercicio11 {
